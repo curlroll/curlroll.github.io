@@ -112,3 +112,13 @@ footer .brand{justify-content:center;margin-bottom:10px;}
 footer .brand .script{font-size:26px;}
 footer nav{margin:12px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;}
 footer nav a{color:#c7cede;text-decoration:none;}
+
+/* 比較表：スマホではカード型に */
+@media(max-width:600px){
+  table.compare thead{display:none;}
+  table.compare,table.compare tbody,table.compare tr,table.compare td{display:block;width:100%;}
+  table.compare tr{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px;background:#fff;}
+  table.compare td{border:none;padding:4px 0;}
+  table.compare td:first-child{font-size:16px;}
+  table.compare td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;color:var(--orange);}
+}
