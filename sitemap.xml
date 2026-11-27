@@ -3,9 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://curlroll.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-27</lastmod>
     <image:image><image:loc>https://curlroll.github.io/images/ogp.jpg</image:loc></image:image>
     <image:image><image:loc>https://curlroll.github.io/images/chara/curl-full.webp</image:loc></image:image>
     <image:image><image:loc>https://curlroll.github.io/images/gallery-01.jpg</image:loc></image:image>
@@ -13,5 +11,27 @@
     <image:image><image:loc>https://curlroll.github.io/images/gallery-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://curlroll.github.io/images/gallery-04.jpg</image:loc></image:image>
     <image:image><image:loc>https://curlroll.github.io/images/gallery-05.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://curlroll.github.io/mochikomi/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image><image:loc>https://curlroll.github.io/images/lineup-name.jpg</image:loc></image:image>
+    <image:image><image:loc>https://curlroll.github.io/images/lineup-team.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://curlroll.github.io/team/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image><image:loc>https://curlroll.github.io/images/gallery-01-thumb.webp</image:loc></image:image>
+    <image:image><image:loc>https://curlroll.github.io/images/gallery-02-thumb.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://curlroll.github.io/goods/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image><image:loc>https://curlroll.github.io/images/gallery-05-thumb.webp</image:loc></image:image>
+    <image:image><image:loc>https://curlroll.github.io/images/gallery-03-thumb.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://curlroll.github.io/dtf/</loc>
+    <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>
